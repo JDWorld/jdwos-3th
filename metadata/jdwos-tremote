@@ -1,0 +1,13 @@
+pkgname=jdwos-tremote
+pkgver=Latest
+pkgdesc=TailRemote è un software open source per il desktop remoto ad altissime prestazioni che pesa appena 500 KB. Web Site: https://tailremote.com/
+pkgtags=TailRemote open-source desktop remote peer-2-peer
+dependencies=nessuna
+dependenciesdeb=nessuna
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=16K
+installed_size=16K
+build_date=24-12-2026
+update_date=27-12-2026

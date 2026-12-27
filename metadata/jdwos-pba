@@ -1,6 +1,13 @@
 pkgname=jdwos-pba
 pkgver=Latest
-pkgdesc=Trasforma Android in un pannello da scrivania per il PC. Web Site: https://pcsx2.net/
-installed_size=116M
+pkgdesc=Trasforma Android in un pannello da scrivania per il PC. Web Site: https://ersinkoc.github.io/phonebox/
+pkgtags=PhoneBox agetns android linux pc dashboard mirror system monitor
+dependencies=nessuna
+dependenciesdeb=nessuna
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=16K
+installed_size=16K
 build_date=19-12-2026
-update_date=19-12-2026
+update_date=27-12-2026

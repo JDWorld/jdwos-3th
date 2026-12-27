@@ -1,0 +1,13 @@
+pkgname=jdwos-gopher64
+pkgver=Latest
+pkgdesc=Emulatore per console Nintendo 64. Web Site: https://gopher64.com/
+pkgtags=GoPher64 emulator console nintendo n64 arcade games retro
+dependencies=nessuna
+dependenciesdeb=nessuna
+architecture=x86_64 / JDW
+license=Simplified BSD License
+maintainer=JDWorld
+package_size=20K
+installed_size=20K
+build_date=26-12-2026
+update_date=27-12-2026
